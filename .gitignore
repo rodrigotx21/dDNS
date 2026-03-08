@@ -1,0 +1,25 @@
+# Binaries
+/bin/
+/*_test
+
+# Build artifacts
+*.o
+*.a
+*.out
+
+# IDE files
+**/.idea/
+**/.vscode/
+*.swp
+*.iml
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Test cache
+**/cache/**
+**/.cache/**
+
+# Generated protobuf files
+*.pb.go
